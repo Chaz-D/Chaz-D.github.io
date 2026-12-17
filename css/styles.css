@@ -414,15 +414,15 @@ img,video{max-width:100%}
 #headers .hint{text-align:center}
 
 .yt-wrap{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
-.yt{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:#000;cursor:pointer;display:block}
+.yt{text-decoration:none;position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:#000;cursor:pointer;display:block}
 .yt img{width:100%;height:100%;object-fit:cover;display:block}
 .yt .play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;background:var(--accent,#ff5a4d);box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .2s}
 .yt .play::before{content:"";position:absolute;left:33px;top:24px;border-left:28px solid #fff;border-top:18px solid transparent;border-bottom:18px solid transparent}
 .yt:hover .play,.yt:focus-visible .play{transform:scale(1.08)}
 .yt-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.motion-vid>.cap{text-align:center;margin:14px 0 0}.motion-vid>.cap a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
 #storyboard{margin-top:56px}
 .sblock>.hint{text-align:center}
 .wbf .wgrp{max-width:55%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sblock>p.hint{max-width:none;margin:22px 0 0;text-align:center}
-.sec-head:has(+.adnote){margin-bottom:14px}.adnote{color:var(--muted);font-size:14px;margin:0 0 40px}
+.adnote{font-style:normal}
+@media (max-width:640px){.yt .play{width:60px;height:60px}.yt .play::before{left:23px;top:17px;border-left:20px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent}}
