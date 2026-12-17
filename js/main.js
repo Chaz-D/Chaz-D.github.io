@@ -39,3 +39,5 @@ l.addEventListener('click',e=>{if(e.target.closest('a')){l.classList.remove('ope
 document.querySelectorAll('.wbf').forEach(f=>{const t=f.querySelector('.track'),im=[...t.children],d=f.querySelector('.wdots'),g=f.querySelector('.wgrp'),c=f.querySelector('.wcap');
 im.forEach(()=>d.appendChild(document.createElement('i')));
 const u=()=>{const i=Math.min(im.length-1,Math.max(0,Math.round(t.scrollLeft/t.clientWidth)));g.textContent=im[i].dataset.grp;c.textContent=im[i].alt;[...d.children].forEach((x,j)=>x.classList.toggle('on',j===i))};u();t.addEventListener('scroll',u,{passive:true})});
+
+document.querySelectorAll('.yt').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';f.title=b.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceWith(f)}));
