@@ -426,3 +426,17 @@ img,video{max-width:100%}
 .sblock>p.hint{max-width:none;margin:22px 0 0;text-align:center}
 .adnote{font-style:normal}
 @media (max-width:640px){.yt .play{width:60px;height:60px}.yt .play::before{left:23px;top:17px;border-left:20px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent}}
+
+/* WAZZU spirit mark */
+.wz-marks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:980px;margin:12px auto 0;width:100%}
+.wz-marks figure{margin:0}
+.wz-marks img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+.wz-marks figcaption{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.wz-mocks{display:grid;gap:20px;max-width:1100px;margin:28px auto 0;width:100%}
+.wz-row{display:flex;gap:20px}
+.wz-row figure{margin:0;flex:var(--ar,1) 1 0;min-width:0;background:#fff;border-radius:18px;overflow:hidden}
+.wz-row img{width:100%;height:auto;display:block}
+@media(max-width:700px){
+ .wz-marks{grid-template-columns:repeat(2,1fr);gap:10px}
+ .wz-mocks{gap:12px}.wz-row{flex-direction:column;gap:12px}.wz-row figure{flex:none}
+}
