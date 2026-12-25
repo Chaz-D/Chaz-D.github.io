@@ -40,3 +40,7 @@ document.querySelectorAll('.wbf').forEach(f=>{const t=f.querySelector('.track'),
 im.forEach(()=>d.appendChild(document.createElement('i')));
 const u=()=>{const i=Math.min(im.length-1,Math.max(0,Math.round(t.scrollLeft/t.clientWidth)));g.textContent=im[i].dataset.grp;c.textContent=im[i].alt;[...d.children].forEach((x,j)=>x.classList.toggle('on',j===i))};u();t.addEventListener('scroll',u,{passive:true})});
 
+
+(()=>{const b=document.getElementById('themeToggle');if(!b)return;const r=document.documentElement;
+const sync=()=>{const l=r.getAttribute('data-theme')==='light';b.setAttribute('aria-pressed',l?'true':'false');b.setAttribute('aria-label',l?'Switch to dark mode':'Switch to light mode');const m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',l?'#f6f6f4':'#16171a')};
+sync();b.addEventListener('click',()=>{const l=r.getAttribute('data-theme')==='light';if(l)r.removeAttribute('data-theme');else r.setAttribute('data-theme','light');try{localStorage.setItem('theme',l?'dark':'light')}catch(e){}sync()})})();
